@@ -45,4 +45,6 @@ Hernán MA, Robins JM. *Causal Inference: What If*. Chapman & Hall/CRC, 2020, up
 - `results/report.json`, `results/report.md`: generated reference outputs.
 - `.github/workflows/test.yml`: repeatable test runner for GitHub Actions (if enabled).
 
-Research code is provided for review; licensing and publication permissions should be chosen separately before redistribution.
+## License and contributions
+
+This standalone educational module is available under the [MIT License](LICENSE). Contributions are welcome via [CONTRIBUTING.md](CONTRIBUTING.md). The license applies to the material in this repository, not to other BioCancer AI or BioAge projects, their proprietary research, trademarks or datasets.
