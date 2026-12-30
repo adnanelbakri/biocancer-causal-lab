@@ -1,8 +1,3 @@
-# Proposed MIT license — DRAFT FOR OWNER REVIEW
-
-This draft is included solely to review the proposed licensing decision. It is not an operative grant of rights. The license would become effective for this standalone educational module only upon the repository owner's explicit approval and publication of the final `LICENSE` file on the default branch. The rest of BioCancer AI and any proprietary R&D is outside its scope.
-
-```text
 MIT License
 
 Copyright (c) 2026 Adnan El Bakri
@@ -24,4 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-```

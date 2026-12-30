@@ -9,7 +9,7 @@ This repository is for educational examples in causal inference, transparent sim
 Please:
 - Use only artificial examples or clearly documented, appropriately licensed public educational material. Do not submit patient records, identifiers, private datasets, API credentials, confidential information or proprietary algorithms.
 - Clearly label simulated results and distinguish them from observed evidence. State the estimand, design assumptions, limitations, and what the tests actually establish.
-- Submit only material you are authorized to contribute. When the repository's MIT license is adopted, contributions intended for inclusion must be compatible with it; do not add third-party content with incompatible terms.
+- Submit only material you are authorized to contribute. Contributions intended for inclusion must be compatible with the repository's [MIT license](LICENSE); do not add third-party content with incompatible terms.
 - Keep the package dependency-free unless there is a specific scientific or technical reason to change that design.
 
 ## Workflow
@@ -37,4 +37,4 @@ If a change intentionally changes the reference output, explain the difference a
 
 Be respectful, constructive and evidence-oriented. Never request or post personal health information. Report possible security problems privately to GitHub's repository owner through an appropriate secure channel; avoid posting exploit details or credentials in a public issue.
 
-Contributions are subject to maintainer review. No clinical deployment or endorsement is implied. Biocancer AI trademarks, other projects and proprietary R&D are outside the scope of this repository.
+Contributions are subject to maintainer review. No clinical deployment or endorsement is implied. BioCancer AI trademarks, other projects and proprietary R&D are outside the scope of this repository.
