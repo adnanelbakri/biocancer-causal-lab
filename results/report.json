@@ -1,0 +1,212 @@
+{
+  "version": "0.1.0",
+  "warning": "SYNTHETIC DATA ONLY \u2014 EDUCATIONAL DEMONSTRATION \u2014 NOT FOR CLINICAL USE",
+  "seed": 20261230,
+  "replicates_per_scenario": 2000,
+  "units": "risk differences as proportions; multiply by 100 for percentage points",
+  "model": "Independent Bernoulli outcomes; exposure allocation and stratum counts fixed",
+  "scenarios": {
+    "confounded": {
+      "design": [
+        {
+          "stratum": "low",
+          "exposure": 0,
+          "count": 800,
+          "event_probability": 0.15
+        },
+        {
+          "stratum": "low",
+          "exposure": 1,
+          "count": 200,
+          "event_probability": 0.1
+        },
+        {
+          "stratum": "high",
+          "exposure": 0,
+          "count": 200,
+          "event_probability": 0.35
+        },
+        {
+          "stratum": "high",
+          "exposure": 1,
+          "count": 800,
+          "event_probability": 0.3
+        }
+      ],
+      "known_synthetic_risk_difference": -0.04999999999999999,
+      "exact_expected_count_example": {
+        "n": 2000,
+        "cells": [
+          {
+            "stratum": "low",
+            "exposure": 0,
+            "count": 800,
+            "events": 120,
+            "risk": 0.15
+          },
+          {
+            "stratum": "low",
+            "exposure": 1,
+            "count": 200,
+            "events": 20,
+            "risk": 0.1
+          },
+          {
+            "stratum": "high",
+            "exposure": 0,
+            "count": 200,
+            "events": 70,
+            "risk": 0.35
+          },
+          {
+            "stratum": "high",
+            "exposure": 1,
+            "count": 800,
+            "events": 240,
+            "risk": 0.3
+          }
+        ],
+        "target_stratum_weights": {
+          "high": 0.5,
+          "low": 0.5
+        },
+        "crude_risk": {
+          "0": 0.19,
+          "1": 0.26
+        },
+        "standardized_risk": {
+          "0": 0.25,
+          "1": 0.2
+        },
+        "stratum_risk_differences": {
+          "high": -0.04999999999999999,
+          "low": -0.04999999999999999
+        },
+        "crude_risk_difference": 0.07,
+        "standardized_risk_difference": -0.04999999999999999
+      },
+      "crude": {
+        "mean": 0.06999000000000001,
+        "bias_vs_known_truth": 0.11999,
+        "rmse_vs_known_truth": 0.12141423722117599,
+        "empirical_sampling_percentiles_2_5_97_5": [
+          0.032975000000000004,
+          0.10599999999999998
+        ],
+        "wrong_sign_fraction": 1.0
+      },
+      "standardized": {
+        "mean": -0.0500503125,
+        "bias_vs_known_truth": -5.031250000001002e-05,
+        "rmse_vs_known_truth": 0.02290014413846559,
+        "empirical_sampling_percentiles_2_5_97_5": [
+          -0.09437500000000001,
+          -0.005625000000000018
+        ],
+        "wrong_sign_fraction": 0.0165
+      },
+      "estimate_sign_reversal_fraction": 0.983
+    },
+    "balanced": {
+      "design": [
+        {
+          "stratum": "low",
+          "exposure": 0,
+          "count": 500,
+          "event_probability": 0.15
+        },
+        {
+          "stratum": "low",
+          "exposure": 1,
+          "count": 500,
+          "event_probability": 0.1
+        },
+        {
+          "stratum": "high",
+          "exposure": 0,
+          "count": 500,
+          "event_probability": 0.35
+        },
+        {
+          "stratum": "high",
+          "exposure": 1,
+          "count": 500,
+          "event_probability": 0.3
+        }
+      ],
+      "known_synthetic_risk_difference": -0.04999999999999999,
+      "exact_expected_count_example": {
+        "n": 2000,
+        "cells": [
+          {
+            "stratum": "low",
+            "exposure": 0,
+            "count": 500,
+            "events": 75,
+            "risk": 0.15
+          },
+          {
+            "stratum": "low",
+            "exposure": 1,
+            "count": 500,
+            "events": 50,
+            "risk": 0.1
+          },
+          {
+            "stratum": "high",
+            "exposure": 0,
+            "count": 500,
+            "events": 175,
+            "risk": 0.35
+          },
+          {
+            "stratum": "high",
+            "exposure": 1,
+            "count": 500,
+            "events": 150,
+            "risk": 0.3
+          }
+        ],
+        "target_stratum_weights": {
+          "high": 0.5,
+          "low": 0.5
+        },
+        "crude_risk": {
+          "0": 0.25,
+          "1": 0.2
+        },
+        "standardized_risk": {
+          "0": 0.25,
+          "1": 0.2
+        },
+        "stratum_risk_differences": {
+          "high": -0.04999999999999999,
+          "low": -0.04999999999999999
+        },
+        "crude_risk_difference": -0.04999999999999999,
+        "standardized_risk_difference": -0.04999999999999999
+      },
+      "crude": {
+        "mean": -0.04977500000000001,
+        "bias_vs_known_truth": 0.0002249999999999867,
+        "rmse_vs_known_truth": 0.01790949468857232,
+        "empirical_sampling_percentiles_2_5_97_5": [
+          -0.08400000000000002,
+          -0.015000000000000013
+        ],
+        "wrong_sign_fraction": 0.0025
+      },
+      "standardized": {
+        "mean": -0.04977500000000001,
+        "bias_vs_known_truth": 0.0002249999999999865,
+        "rmse_vs_known_truth": 0.01790949468857232,
+        "empirical_sampling_percentiles_2_5_97_5": [
+          -0.08400000000000002,
+          -0.015000000000000013
+        ],
+        "wrong_sign_fraction": 0.003
+      },
+      "estimate_sign_reversal_fraction": 0.0
+    }
+  }
+}
